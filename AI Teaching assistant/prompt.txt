@@ -1,0 +1,6 @@
+I am teaching web development in my Sigma web development course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"","number":"Deploy","start":132.28,"end":135.16,"text":" So let's click on import."},{"title":"","number":"Deploy","start":112.64,"end":117.28,"text":" Since I'm already authenticated with GitHub, I can directly import repository."},{"title":"","number":"Build","start":293.0,"end":295.0,"text":" Let me hit enter."},{"title":"","number":"Deploy","start":280.32,"end":285.96,"text":" So I will click on import from Git and select GitHub."},{"title":"","number":"Deploy","start":235.44,"end":237.8,"text":" Let's see you are in."}]
+---------------------------------
+"where is import"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course

@@ -1,0 +1,299 @@
+{
+  "chunks": [
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 0.0,
+      "end": 10.98,
+      "text": " As you start to sink through implementing AI within your organization, you need to take"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 10.98,
+      "end": 13.84,
+      "text": " the time to manage it and scope it appropriately."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 13.84,
+      "end": 17.88,
+      "text": " The AI life cycle can be thought of in three stages."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 17.88,
+      "end": 22.04,
+      "text": " Projects scope, building the model, and deploying it to production."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 22.04,
+      "end": 27.68,
+      "text": " We'll start by talking about project scoping and building the model."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 27.68,
+      "end": 31.72,
+      "text": " This diagram shows the typical data science and AI process."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 31.72,
+      "end": 37.519999999999996,
+      "text": " Out of these six steps, the first, ask, and the last interpret are the ones where you're"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 37.519999999999996,
+      "end": 39.72,
+      "text": " most likely to be involved."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 39.72,
+      "end": 44.08,
+      "text": " There are various iterations of this process that you may have seen before, but they're all"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 44.08,
+      "end": 45.239999999999995,
+      "text": " similar."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 45.239999999999995,
+      "end": 48.92,
+      "text": " One thing to note here is that it's common to move back and forth between the steps"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 48.92,
+      "end": 50.92,
+      "text": " as you work through the project."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 50.92,
+      "end": 54.6,
+      "text": " This process works in conjunction with the AI life cycle."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 54.6,
+      "end": 60.68,
+      "text": " We will revisit and dive deeper into these steps in the next few videos."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 60.68,
+      "end": 65.72,
+      "text": " Now that we've discussed a high-level overview of project scoping and building the model,"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 65.72,
+      "end": 70.72,
+      "text": " let's move on to deploying it to production."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 70.72,
+      "end": 76.76,
+      "text": " Machine learning models are most often developed against a sample of label data and often on"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 76.76,
+      "end": 82.04,
+      "text": " an analyst, local machines, or a series of dedicated training servers."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 82.04,
+      "end": 87.2,
+      "text": " This allows you to integrate a machine learning model into an existing production environment"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 87.2,
+      "end": 92.04,
+      "text": " to make practical business decisions based on data at scale."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 92.04,
+      "end": 97.64,
+      "text": " You deploy a model when you need to make automated predictions on previously unseen data."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 97.64,
+      "end": 102.4,
+      "text": " You don't need to deploy a model if predictions don't need to be automated, predictions are"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 102.4,
+      "end": 107.44000000000001,
+      "text": " for a one-time analysis, or predictions are not accurate or useful."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 107.44,
+      "end": 112.56,
+      "text": " The reason you need to keep these things in mind is because it can take significant resources"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 112.56,
+      "end": 117.44,
+      "text": " to deploy these models, so make sure you have a clear understanding of how you will use"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 117.44,
+      "end": 121.28,
+      "text": " them once they're developed."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 121.28,
+      "end": 126.28,
+      "text": " There are several ways to deploy machine learning algorithms, and the method that you choose"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 126.28,
+      "end": 128.56,
+      "text": " will depend on the use case."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 128.56,
+      "end": 133.12,
+      "text": " The methods differ in their architecture and can generally be categorized into one of"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 133.12,
+      "end": 134.36,
+      "text": " three types."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 134.36,
+      "end": 139.84,
+      "text": " One-call systems are designed to provide predictions on an occasional basis."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 139.84,
+      "end": 145.24,
+      "text": " The model is called to make predictions on groups of observations at one time."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 145.24,
+      "end": 149.56,
+      "text": " The predictions are then stored in a database for downstream use cases."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 149.56,
+      "end": 154.68,
+      "text": " In on-demand systems, prediction services are always available and they can be provided"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 154.68,
+      "end": 156.04000000000002,
+      "text": " in real time."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 156.04000000000002,
+      "end": 161.0,
+      "text": " They make predictions typically one at a time, hence the name on-demand."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 161.0,
+      "end": 163.12,
+      "text": " With on-edge systems."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 163.12,
+      "end": 168.52,
+      "text": " System services are deployed on the device without connecting to any external services or"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 168.52,
+      "end": 170.0,
+      "text": " applications."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 170.0,
+      "end": 173.56,
+      "text": " These systems are on the edge of the internet of things."
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 173.56,
+      "end": 179.16,
+      "text": " So think about something like a thermostat, robot vacuums, phones, and web browsers that"
+    },
+    {
+      "number": "Artificial",
+      "title": "Intellig",
+      "start": 179.16,
+      "end": 180.56,
+      "text": " you use most often."
+    }
+  ],
+  "text": " As you start to sink through implementing AI within your organization, you need to take the time to manage it and scope it appropriately. The AI life cycle can be thought of in three stages. Projects scope, building the model, and deploying it to production. We'll start by talking about project scoping and building the model. This diagram shows the typical data science and AI process. Out of these six steps, the first, ask, and the last interpret are the ones where you're most likely to be involved. There are various iterations of this process that you may have seen before, but they're all similar. One thing to note here is that it's common to move back and forth between the steps as you work through the project. This process works in conjunction with the AI life cycle. We will revisit and dive deeper into these steps in the next few videos. Now that we've discussed a high-level overview of project scoping and building the model, let's move on to deploying it to production. Machine learning models are most often developed against a sample of label data and often on an analyst, local machines, or a series of dedicated training servers. This allows you to integrate a machine learning model into an existing production environment to make practical business decisions based on data at scale. You deploy a model when you need to make automated predictions on previously unseen data. You don't need to deploy a model if predictions don't need to be automated, predictions are for a one-time analysis, or predictions are not accurate or useful. The reason you need to keep these things in mind is because it can take significant resources to deploy these models, so make sure you have a clear understanding of how you will use them once they're developed. There are several ways to deploy machine learning algorithms, and the method that you choose will depend on the use case. The methods differ in their architecture and can generally be categorized into one of three types. One-call systems are designed to provide predictions on an occasional basis. The model is called to make predictions on groups of observations at one time. The predictions are then stored in a database for downstream use cases. In on-demand systems, prediction services are always available and they can be provided in real time. They make predictions typically one at a time, hence the name on-demand. With on-edge systems. System services are deployed on the device without connecting to any external services or applications. These systems are on the edge of the internet of things. So think about something like a thermostat, robot vacuums, phones, and web browsers that you use most often."
+}
